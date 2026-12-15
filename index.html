@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>제주 오름 산책 — 368개의 작은 화산 이야기</title>
+<meta name="description" content="제주 오름이 무엇인지, 꼭 가 볼 만한 오름 8곳과 계절별 추천, 탐방 예절까지 한 페이지로 소개합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#3b2a1e;--sub:#6e5a49;--cream:#fff8ec;--paper:#f6ead2;--green:#6f9a4a;--deep:#3f6b3a;--sun:#f2a03d;--red:#c8483a;--sky:#f8d7a0;--line:#e3d2b3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Gowun Dodum','Malgun Gothic','Apple SD Gothic Neo',sans-serif;color:var(--ink);background:var(--cream);line-height:1.7;word-break:keep-all}
+h1,h2,h3,.jua{font-family:'Jua','Malgun Gothic',sans-serif;font-weight:normal;line-height:1.3}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:#fff8ecee;backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:56px}
+nav .logo{font-family:'Jua',sans-serif;font-size:20px;text-decoration:none;color:var(--deep);margin-right:auto}
+nav a.m{text-decoration:none;font-size:15px;color:var(--sub)}
+nav a.m:hover{color:var(--red)}
+@media(max-width:640px){nav a.m{display:none}}
+/* hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;background:linear-gradient(#f4b96b 0%,#f8d7a0 38%,#fbe9c8 62%,#fff8ec 100%)}
+.hero svg.land{position:absolute;left:0;bottom:0;width:100%;height:62%}
+.sunball{position:absolute;right:8%;top:12%;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,#fff3c4,#ffd36b 60%,#f6a845);box-shadow:0 0 80px 30px #ffd36b88}
+.hero .copy{position:relative;z-index:2;padding:40px 0 34vh}
+.hero .tag{display:inline-block;background:#fff8;border:1px solid #fff;border-radius:20px;padding:2px 14px;font-size:14px;color:var(--sub)}
+.hero h1{font-size:clamp(40px,8vw,76px);margin:10px 0 8px;color:#5a3418;text-shadow:0 2px 0 #fff9}
+.hero p{font-size:clamp(16px,2.4vw,20px);max-width:520px;margin:0;color:#5b4433}
+.cta{display:inline-block;margin-top:22px;background:var(--deep);color:#fff;text-decoration:none;font-family:'Jua',sans-serif;font-size:18px;padding:12px 24px;border-radius:30px;box-shadow:0 4px 0 #24401f}
+.cta:hover{transform:translateY(-2px)}
+/* sections */
+section{padding:84px 0}
+.eyebrow{color:var(--red);font-family:'Jua',sans-serif;letter-spacing:2px;font-size:15px}
+section h2{font-size:clamp(28px,4.4vw,40px);margin:6px 0 18px}
+.lead{font-size:18px;color:var(--sub);max-width:720px}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+.what-fig{background:var(--paper);border-radius:24px;padding:20px}
+.what-fig figcaption{text-align:center;font-size:14px;color:var(--sub);margin-top:6px}
+.dict{margin-top:18px;border-left:4px solid var(--sun);background:#fff;padding:12px 16px;border-radius:0 12px 12px 0;font-size:16px}
+/* numbers */
+.nums{background:var(--deep);color:#fff}
+.nums .eyebrow{color:#ffd36b}
+.ngrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
+@media(max-width:800px){.ngrid{grid-template-columns:repeat(2,1fr)}}
+.ncard{background:#ffffff14;border:1px solid #ffffff2a;border-radius:20px;padding:22px 18px}
+.ncard b{display:block;font-family:'Jua',sans-serif;font-size:44px;color:#ffd36b;line-height:1.1}
+.ncard span{font-size:15px;color:#e8f0e2}
+/* oreum cards */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px}
+.filters button{font-family:'Jua',sans-serif;font-size:16px;border:2px solid var(--line);background:#fff;color:var(--sub);border-radius:22px;padding:6px 16px;cursor:pointer}
+.filters button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #3b2a1e1c}
+.card.hide{display:none}
+.card svg{display:block;width:100%;height:150px}
+.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:24px;margin:0}
+.card .loc{font-size:14px;color:var(--sub);margin-top:-6px}
+.card p{margin:0;font-size:15.5px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.meta span{font-size:13px;background:var(--paper);border-radius:12px;padding:2px 10px;color:#5b4433}
+.meta .lv1{background:#e1f0d2;color:#355d24}.meta .lv2{background:#fde7c4;color:#8a5414}.meta .lv3{background:#f8d3cc;color:#8f2f22}
+/* seasons */
+.seasons{background:var(--paper)}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:24px}
+@media(max-width:800px){.sgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:460px){.sgrid{grid-template-columns:1fr}}
+.season{border-radius:22px;padding:22px 20px;background:#fff;border-top:8px solid}
+.season h3{font-size:24px;margin:0 0 6px}
+.season p{margin:0 0 10px;font-size:15px;color:var(--sub)}
+.season ul{margin:0;padding-left:18px;font-size:15px}
+.sp{border-color:#f3a6b8}.su{border-color:#6fb37a}.au{border-color:#d9a441}.wi{border-color:#9fb8d6}
+/* etiquette */
+.rules{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:24px}
+.rule{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px}
+.rule .ic{font-size:34px}
+.rule h3{font-size:20px;margin:6px 0 4px}
+.rule p{margin:0;font-size:15px;color:var(--sub)}
+.notice{margin-top:26px;background:#fff3e0;border:1px dashed var(--sun);border-radius:16px;padding:14px 18px;font-size:15px}
+footer{background:var(--ink);color:#e9dcc8;padding:40px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+ <a class="logo" href="#top">⛰️ 제주 오름 산책</a>
+ <a class="m" href="#what">오름이란</a>
+ <a class="m" href="#oreums">추천 오름</a>
+ <a class="m" href="#seasons">계절별</a>
+ <a class="m" href="#manners">탐방 예절</a>
+</div></nav>
+
+<header class="hero" id="top">
+ <div class="sunball" aria-hidden="true"></div>
+ <svg class="land" viewBox="0 0 1440 560" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 330 Q120 250 230 300 Q330 170 470 280 Q560 230 640 290 Q780 120 930 270 Q1030 210 1110 270 Q1240 180 1360 260 L1440 250 L1440 560 L0 560Z" fill="#b9c78a"/>
+  <path d="M0 400 Q160 300 300 380 Q420 270 560 370 Q700 300 820 380 Q980 250 1130 370 Q1260 310 1440 360 L1440 560 L0 560Z" fill="#8fb064"/>
+  <path d="M0 470 Q200 390 380 460 Q560 380 760 460 Q940 400 1120 460 Q1300 410 1440 450 L1440 560 L0 560Z" fill="#6f9a4a"/>
+  <g stroke="#e9d9a8" stroke-width="2" opacity=".75">
+   <path d="M150 520 l-6 -30 M162 524 l2 -34 M174 522 l8 -30"/><path d="M520 528 l-6 -30 M532 530 l2 -34 M544 528 l8 -30"/><path d="M980 524 l-6 -30 M992 526 l2 -34 M1004 524 l8 -30"/><path d="M1280 520 l-6 -30 M1292 522 l2 -34"/>
+  </g>
+ </svg>
+ <div class="wrap copy">
+  <span class="tag">제주의 368개 작은 화산</span>
+  <h1>오름에 오르면<br>제주가 보인다</h1>
+  <p>한라산 자락에 봉긋봉긋 솟은 오름. 30분만 걸어 올라도 바다와 들판, 그리고 또 다른 오름들이 한눈에 펼쳐집니다.</p>
+  <a class="cta" href="#oreums">추천 오름 보러 가기 ↓</a>
+ </div>
+</header>
+
+<section id="what"><div class="wrap two">
+ <div class="reveal">
+  <div class="eyebrow">WHAT IS OREUM</div>
+  <h2>오름이란 무엇일까요?</h2>
+  <p class="lead">오름은 한라산이 만들어지는 동안 그 주변에서 작은 화산 분출이 일어나 생긴 <b>기생화산</b>이에요. 큰 산의 몸에 붙어 따로 솟아난 작은 산이라는 뜻이지요.</p>
+  <p>제주 곳곳에 360개가 넘는 오름이 흩어져 있어서, 이렇게 많은 기생화산이 모인 곳은 세계적으로도 드뭅니다. 대부분 꼭대기에 움푹 파인 분화구(굼부리)가 있고, 높이가 낮아 누구나 가볍게 오를 수 있어요.</p>
+  <div class="dict"><b class="jua">📖 '오름'이라는 말</b><br>'오르다'에서 온 제주어로, 작은 산이나 봉우리를 뜻해요. 그래서 이름도 '○○오름', '○○봉', '○○악'처럼 다양하게 불립니다.</div>
+ </div>
+ <figure class="what-fig reveal">
+  <svg viewBox="0 0 400 260" role="img" aria-label="한라산 둘레에 작은 오름들이 솟아 있는 그림">
+   <rect width="400" height="260" rx="16" fill="#fbe9c8"/>
+   <path d="M0 200 Q200 170 400 200 L400 260 L0 260Z" fill="#7fb0c8"/>
+   <path d="M40 210 Q200 40 360 210Z" fill="#8fb064"/>
+   <path d="M170 92 Q200 70 230 92 Q200 100 170 92Z" fill="#fff"/>
+   <g fill="#6f9a4a"><path d="M30 214 Q55 180 80 214Z"/><path d="M95 205 Q118 176 141 205Z"/><path d="M262 205 Q286 172 310 205Z"/><path d="M322 214 Q348 184 374 214Z"/><path d="M150 215 Q170 192 190 215Z"/><path d="M215 215 Q236 188 257 215Z"/></g>
+   <g fill="#4f7a34"><ellipse cx="118" cy="182" rx="8" ry="2.5"/><ellipse cx="286" cy="178" rx="9" ry="2.5"/></g>
+   <text x="200" y="130" text-anchor="middle" font-family="Jua,sans-serif" font-size="18" fill="#3f6b3a">한라산</text>
+   <g font-family="Jua,sans-serif" font-size="13" fill="#5b4433" text-anchor="middle"><text x="118" y="168">오름</text><text x="286" y="164">오름</text><text x="55" y="176">오름</text></g>
+  </svg>
+  <figcaption>한라산 둘레에 흩어진 작은 화산들이 바로 오름이에요.</figcaption>
+ </figure>
+</div></section>
+
+<section class="nums"><div class="wrap">
+ <div class="eyebrow">OREUM IN NUMBERS</div>
+ <h2>숫자로 보는 오름</h2>
+ <div class="ngrid">
+  <div class="ncard reveal"><b>368</b><span>제주에 있는 오름의 수 (흔히 쓰는 조사 기준)</span></div>
+  <div class="ncard reveal"><b>30분</b><span>대부분의 오름 정상까지 걸리는 시간</span></div>
+  <div class="ncard reveal"><b>2007</b><span>성산일출봉이 유네스코 세계자연유산에 오른 해</span></div>
+  <div class="ncard reveal"><b>360°</b><span>정상에서 펼쳐지는 바다·들판·한라산 전망</span></div>
+ </div>
+</div></section>
+
+<section id="oreums"><div class="wrap">
+ <div class="eyebrow">MUST-VISIT OREUM</div>
+ <h2>꼭 가 볼 만한 오름 8곳</h2>
+ <p class="lead">난이도와 분위기로 골라 보세요. 높이는 해발 기준 대략적인 값이고, 소요 시간은 정상까지 오르는 데 걸리는 대략적인 시간이에요.</p>
+ <div class="filters" role="group" aria-label="오름 필터">
+  <button class="on" data-f="all">전체</button>
+  <button data-f="easy">🌱 가볍게</button>
+  <button data-f="view">🌅 일출·노을</button>
+  <button data-f="grass">🌾 억새</button>
+  <button data-f="crater">🕳️ 분화구</button>
+ </div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="seasons" id="seasons"><div class="wrap">
+ <div class="eyebrow">FOUR SEASONS</div>
+ <h2>계절마다 다른 얼굴</h2>
+ <p class="lead">같은 오름이라도 계절에 따라 전혀 다른 풍경을 보여 줘요.</p>
+ <div class="sgrid">
+  <div class="season sp reveal"><h3>🌸 봄</h3><p>들판이 연둣빛으로 물들고 유채꽃이 피어요.</p><ul><li>성산일출봉 아래 유채밭</li><li>백약이오름 초록 능선</li></ul></div>
+  <div class="season su reveal"><h3>🌿 여름</h3><p>짙은 초록과 시원한 바닷바람. 이른 아침이 좋아요.</p><ul><li>금오름 분화구 습지</li><li>아부오름 둥근 굼부리</li></ul></div>
+  <div class="season au reveal"><h3>🌾 가을</h3><p>오름이 가장 빛나는 계절. 은빛 억새가 물결쳐요.</p><ul><li>새별오름 억새 능선</li><li>따라비오름 억새 물결</li></ul></div>
+  <div class="season wi reveal"><h3>❄️ 겨울</h3><p>맑은 날 눈 덮인 한라산이 또렷이 보여요.</p><ul><li>다랑쉬오름에서 한라산 조망</li><li>용눈이오름 부드러운 능선</li></ul></div>
+ </div>
+</div></section>
+
+<section id="manners"><div class="wrap">
+ <div class="eyebrow">TRAIL MANNERS</div>
+ <h2>오름을 지키는 탐방 예절</h2>
+ <p class="lead">오름의 흙과 풀은 한번 망가지면 회복하는 데 오랜 시간이 걸려요. 모두가 오래 즐길 수 있도록 함께 지켜 주세요.</p>
+ <div class="rules">
+  <div class="rule reveal"><div class="ic">👣</div><h3>정해진 길로만</h3><p>탐방로를 벗어나면 풀이 밟혀 흙이 쓸려 내려가요.</p></div>
+  <div class="rule reveal"><div class="ic">🗑️</div><h3>쓰레기는 되가져가기</h3><p>오름에는 쓰레기통이 거의 없어요. 작은 봉투를 챙기세요.</p></div>
+  <div class="rule reveal"><div class="ic">🚧</div><h3>휴식년제 확인</h3><p>자연 회복을 위해 출입을 막은 오름이 있어요. 가기 전에 꼭 확인해요.</p></div>
+  <div class="rule reveal"><div class="ic">🐴</div><h3>방목 가축은 멀리서</h3><p>말과 소를 놀라게 하지 말고, 목장 문은 꼭 닫아 주세요.</p></div>
+  <div class="rule reveal"><div class="ic">🌬️</div><h3>바람에 대비하기</h3><p>정상은 바람이 세요. 바람막이와 미끄럽지 않은 신발을 준비해요.</p></div>
+  <div class="rule reveal"><div class="ic">🔥</div><h3>불씨는 절대 금지</h3><p>마른 억새와 풀은 불에 아주 약해요. 흡연과 취사는 하지 않아요.</p></div>
+ </div>
+ <div class="notice">📌 휴식년제, 입장 시간, 주차 정보는 바뀔 수 있어요. 출발 전에 제주특별자치도 관광 정보 사이트(visitjeju.net)나 관할 기관의 안내를 확인하세요.</div>
+</div></section>
+
+<footer><div class="wrap">
+ <span>⛰️ 제주 오름 산책 — 오름의 아름다움을 소개하는 한 페이지</span>
+ <span>그림은 모두 직접 그린 일러스트입니다</span>
+</div></footer>
+
+<script>
+const OREUMS=[
+ {n:'성산일출봉',loc:'서귀포시 성산읍',h:'약 182m',t:'20~30분',lv:2,tags:['view','crater'],c:['#f4b96b','#b98b5a','#7fb0c8'],shape:'tuff',
+  d:'바다에서 솟아오른 거대한 왕관 모양 분화구. 유네스코 세계자연유산이자 제주 대표 해돋이 명소예요.'},
+ {n:'다랑쉬오름',loc:'제주시 구좌읍',h:'약 382m',t:'30~40분',lv:3,tags:['crater','view'],c:['#f8d7a0','#5f8a42','#b9c78a'],shape:'tall',
+  d:'"오름의 여왕"이라 불려요. 깔때기처럼 깊은 굼부리와 정상에서 보는 동쪽 오름 군락이 압권이에요.'},
+ {n:'용눈이오름',loc:'제주시 구좌읍',h:'약 248m',t:'30분 안팎',lv:1,tags:['easy','grass'],c:['#fbe9c8','#9cbb6a','#c9d79a'],shape:'soft',
+  d:'용이 누운 듯 부드러운 곡선의 능선. 사진가들이 사랑한 오름으로, 쉬어 가며 걷기 좋아요.'},
+ {n:'새별오름',loc:'제주시 애월읍',h:'약 519m',t:'20~30분 (가파름)',lv:2,tags:['grass','view'],c:['#f2a970','#c9a65a','#e3cf8e'],shape:'tall',
+  d:'가을이면 온 사면이 은빛 억새로 뒤덮여요. 노을 무렵 능선 실루엣이 특히 아름다워요.'},
+ {n:'금오름',loc:'제주시 한림읍',h:'약 428m',t:'30~40분',lv:2,tags:['crater','view'],c:['#f8d7a0','#6f9a4a','#a6c47a'],shape:'lake',
+  d:'분화구 안에 비가 오면 물이 고이는 작은 못이 생겨요. 서쪽 바다로 지는 노을 명소예요.'},
+ {n:'따라비오름',loc:'서귀포시 표선면',h:'약 342m',t:'30~40분',lv:2,tags:['grass','crater'],c:['#fbe3b8','#c79e52','#e6cf90'],shape:'multi',
+  d:'굼부리가 세 개나 있어 능선이 여러 겹으로 굽이쳐요. 가을 억새 오름으로 손꼽혀요.'},
+ {n:'아부오름',loc:'제주시 구좌읍',h:'약 301m',t:'10~15분',lv:1,tags:['easy','crater'],c:['#fbe9c8','#7fa852','#b9c78a'],shape:'flat',
+  d:'조금만 오르면 둥글고 넓은 굼부리가 한눈에! 짧고 완만해서 아이와 함께 가기 좋아요.'},
+ {n:'백약이오름',loc:'서귀포시 표선면',h:'약 357m',t:'20~30분',lv:1,tags:['easy','view'],c:['#fde2c0','#8fb064','#c9d79a'],shape:'soft',
+  d:'약초가 많아 붙은 이름이에요. 계단길이 잘 정비돼 있고, 정상 둘레를 한 바퀴 돌 수 있어요.'}
+];
+const LV=['','가벼움','보통','조금 힘듦'];
+function art(o){
+ const[sky,hill,far]=o.c;let m='';
+ if(o.shape==='tuff')m=`<path d="M0 150 L0 118 Q60 112 120 118 L140 70 Q200 52 260 70 L280 118 Q340 112 400 118 L400 150Z" fill="${far}"/><path d="M120 118 L140 70 Q200 52 260 70 L280 118Z" fill="${hill}"/><path d="M150 72 Q200 90 250 72" stroke="#7a5a3a" stroke-width="3" fill="none"/>`;
+ else if(o.shape==='tall')m=`<path d="M0 150 Q90 120 150 130 Q220 30 300 120 Q360 110 400 130 L400 150Z" fill="${far}" opacity=".6"/><path d="M60 150 Q180 26 330 150Z" fill="${hill}"/><path d="M170 62 Q195 74 220 62" stroke="#0003" stroke-width="3" fill="none"/>`;
+ else if(o.shape==='soft')m=`<path d="M0 150 Q80 90 160 110 Q240 70 320 104 Q370 96 400 110 L400 150Z" fill="${hill}"/><path d="M0 150 Q120 126 240 136 Q330 128 400 136 L400 150Z" fill="${far}"/>`;
+ else if(o.shape==='lake')m=`<path d="M40 150 Q200 34 360 150Z" fill="${hill}"/><ellipse cx="200" cy="72" rx="40" ry="8" fill="#5b8fa8"/><path d="M160 72 Q200 64 240 72" stroke="#3f6b3a" stroke-width="2" fill="none"/>`;
+ else if(o.shape==='multi')m=`<path d="M0 150 Q60 80 120 104 Q170 60 230 100 Q290 56 350 98 Q380 90 400 104 L400 150Z" fill="${hill}"/><path d="M95 100 Q120 108 145 100 M205 96 Q230 104 255 96 M325 94 Q350 102 375 94" stroke="#0003" stroke-width="2" fill="none"/>`;
+ else m=`<path d="M30 150 Q80 76 200 72 Q320 76 370 150Z" fill="${hill}"/><ellipse cx="200" cy="80" rx="80" ry="10" fill="#0002"/>`;
+ const grass=o.tags.includes('grass')?`<g stroke="#f5ecd0" stroke-width="2" opacity=".85">${[40,90,140,250,300,350].map(x=>`<path d="M${x} 150 l-4 -18 M${x+6} 150 l2 -20 M${x+12} 150 l6 -16"/>`).join('')}</g>`:'';
+ const sun=o.tags.includes('view')?`<circle cx="320" cy="38" r="16" fill="#ffd36b"/>`:'';
+ return `<svg viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="150" fill="${sky}"/>${sun}${m}${grass}</svg>`}
+const grid=document.getElementById('grid');
+grid.innerHTML=OREUMS.map(o=>`<article class="card" data-tags="${o.tags.join(' ')}">${art(o)}<div class="body"><h3>${o.n}</h3><div class="loc">📍 ${o.loc}</div><p>${o.d}</p><div class="meta"><span>⛰️ ${o.h}</span><span>⏱️ ${o.t}</span><span class="lv${o.lv}">${LV[o.lv]}</span></div></div></article>`).join('');
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
+ const f=b.dataset.f;grid.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',f!=='all'&&!c.dataset.tags.split(' ').includes(f)))});
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15}):null;
+document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
+</script>
+</body>
+</html>
